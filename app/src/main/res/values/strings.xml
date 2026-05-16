@@ -1,0 +1,5 @@
+<resources>
+        <string name="app_name">cardViewApp</string>
+        <string name="card_title">Title</string>
+        <string name="card_description">Description</string>
+</resources>
